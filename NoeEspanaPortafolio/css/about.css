@@ -1,0 +1,54 @@
+.about {
+  padding: 75px 0 100px;
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 10%;
+  align-items: center;
+}
+.portrait {
+  aspect-ratio: 4/5;
+  background:
+    radial-gradient(ellipse at 50% 35%, #5094ab55, transparent 45%),
+    linear-gradient(140deg, #333, #161616);
+  display: grid;
+  place-items: end start;
+  padding: 16px;
+  color: #aaa;
+  font: 10px var(--mono);
+  border: 1px solid var(--line);
+}
+.about h1 {
+  font-size: clamp(48px, 7vw, 85px);
+  line-height: 1;
+  letter-spacing: -0.07em;
+}
+.about p {
+  color: #aaa;
+  font-size: 13px;
+}
+.about .lead {
+  font-size: 17px;
+  color: #eee;
+}
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 25px 0;
+}
+.skills span {
+  border: 1px solid var(--line);
+  padding: 7px 10px;
+  font: 10px var(--mono);
+  color: #bbb;
+}
+@media (max-width: 650px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+  .portrait {
+    max-width: 350px;
+  }
+}

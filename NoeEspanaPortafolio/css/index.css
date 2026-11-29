@@ -1,0 +1,208 @@
+
+/* ==============================
+   PORTADA / HERO
+============================== */
+
+.hero {
+  min-height: calc(100svh - 78px);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-image: url("https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/BeautyShoot3.png");
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid var(--line);
+}
+
+/* VIÑETA */
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at center, transparent 20%, #121212aa 100%),
+    linear-gradient(to bottom, #12121255, #12121288);
+  z-index: 1;
+}
+
+/* TEXTO CENTRAL */
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(55px, 9vw, 110px);
+  line-height: 1;
+  letter-spacing: -0.06em;
+  margin: 0;
+  color: white;
+  font-weight: 800;
+}
+
+.hero-content p {
+  margin: 18px 0 0;
+  color: white;
+  font-size: clamp(16px, 2vw, 22px);
+  letter-spacing: 0.18em;
+}
+
+
+/* ==============================
+   GALERÍA DE PROYECTOS
+============================== */
+
+.work {
+  padding: 90px 0;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 38px;
+  gap: 20px;
+}
+
+.heading h2,
+.statement h2 {
+  font-size: clamp(36px, 5vw, 60px);
+  line-height: 1.1;
+  letter-spacing: -0.06em;
+  margin: 0;
+}
+
+.heading > p {
+  max-width: 280px;
+  color: #aaa;
+  font-size: 12px;
+}
+
+/* MASONRY */
+/* MASONRY */
+
+.project-grid {
+  columns: 3;
+  column-gap: 20px;
+}
+
+.project-card {
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 24px;
+  break-inside: avoid;
+  overflow: hidden;
+}
+
+.project-card a {
+  display: block;
+  position: relative;
+  overflow: hidden;
+}
+
+.project-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.project-card a:hover img {
+  transform: scale(1.035);
+}
+
+/* TÍTULO DENTRO DE LA IMAGEN */
+
+.project-meta {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 35px 16px 16px;
+  box-sizing: border-box;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.8),
+    transparent
+  );
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.project-meta h3 {
+  margin: 0;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.project-card a:hover .project-meta {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==============================
+   SECCIÓN STATEMENT
+============================== */
+
+.statement {
+  padding: 80px 0 100px;
+  border-top: 1px solid var(--line);
+}
+
+.statement h2 {
+  margin: 20px 0 28px;
+}
+
+.text-link {
+  border-bottom: 1px solid var(--blue);
+  padding-bottom: 6px;
+  font-size: 12px;
+}
+
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 1000px) {
+  .project-grid {
+    columns: 2;
+  }
+}
+
+@media (max-width: 550px) {
+  .project-grid {
+    columns: 1;
+  }
+}
+
+@media (max-width: 550px) {
+  .hero {
+    min-height: calc(100svh - 78px);
+  }
+
+  .hero h1 {
+    font-size: clamp(45px, 12vw, 75px);
+  }
+
+  .heading {
+    display: block;
+  }
+
+  .project-grid {
+    columns: 1;
+  }
+
+  .work {
+    padding: 65px 0;
+  }
+}

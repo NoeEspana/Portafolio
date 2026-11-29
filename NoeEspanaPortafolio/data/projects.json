@@ -1,0 +1,139 @@
+
+[
+  {
+    "id": "beauty-shoot",
+    "title": "Beauty Shoot",
+    "category": "3D ART",
+    "year": "2026",
+    "summary": "",
+    "description": "",
+    "cover": "https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/BeautyShoot3.png",
+    "alt": "Beauty Shoot",
+    "gallery": [
+      {
+        "src": "https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/BeautyShoot3.png",
+        "alt": "Beauty Shoot",
+        "caption": ""
+      }
+    ]
+  },
+  {
+    "id": "pistola",
+    "title": "Pistola",
+    "category": "GAME READY ASSET",
+    "year": "2026",
+    "summary": "",
+    "description": "",
+    "cover": "https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/PISTOL.png",
+    "alt": "Pistola 3D Game Ready Asset",
+    "gallery": [
+      {
+        "src": "https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/PISTOL.png",
+        "alt": "Pistola 3D",
+        "caption": ""
+      }
+    ]
+  },
+  {
+    "id": "escopeta",
+    "title": "Escopeta",
+    "category": "GAME READY ASSET",
+    "year": "2026",
+    "summary": "",
+    "description": "",
+    "cover": "https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/SHOTGUN.png",
+    "alt": "Escopeta 3D Game Ready Asset",
+    "gallery": [
+      {
+        "src": "https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/SHOTGUN.png",
+        "alt": "Escopeta 3D",
+        "caption": ""
+      }
+    ]
+  },
+  {
+    "id": "smg",
+    "title": "SMG",
+    "category": "GAME READY ASSET",
+    "year": "2026",
+    "summary": "",
+    "description": "",
+    "cover": "https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/SMG.png",
+    "alt": "SMG 3D Game Ready Asset",
+    "gallery": [
+      {
+        "src": "https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/SMG.png",
+        "alt": "SMG 3D",
+        "caption": ""
+      }
+    ]
+  },
+  {
+    "id": "sniper",
+    "title": "Sniper",
+    "category": "GAME READY ASSET",
+    "year": "2026",
+    "summary": "",
+    "description": "",
+    "cover": "https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/SNIPER.png",
+    "alt": "Sniper 3D Game Ready Asset",
+    "gallery": [
+      {
+        "src": "https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/SNIPER.png",
+        "alt": "Sniper 3D",
+        "caption": ""
+      }
+    ]
+  },
+  {
+    "id": "lmg",
+    "title": "LMG",
+    "category": "GAME READY ASSET",
+    "year": "2026",
+    "summary": "",
+    "description": "",
+    "cover": "https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/LMG.png",
+    "alt": "LMG 3D Game Ready Asset",
+    "gallery": [
+      {
+        "src": "https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/LMG.png",
+        "alt": "LMG 3D",
+        "caption": ""
+      }
+    ]
+  },
+  {
+    "id": "robot-mediano",
+    "title": "Robot mediano",
+    "category": "3D CHARACTER",
+    "year": "2026",
+    "summary": "",
+    "description": "",
+    "cover": "https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/bot_2.png",
+    "alt": "Enemigo robot mediano 3D",
+    "gallery": [
+      {
+        "src": "https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/bot_2.png",
+        "alt": "Robot mediano 3D",
+        "caption": ""
+      }
+    ]
+  },
+  {
+    "id": "robot-grande",
+    "title": "Robot grande",
+    "category": "3D CHARACTER",
+    "year": "2026",
+    "summary": "",
+    "description": "",
+    "cover": "https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/bot_3.png",
+    "alt": "Enemigo robot grande 3D",
+    "gallery": [
+      {
+        "src": "https://yarlsgpvaoquonxtbgvp.supabase.co/storage/v1/object/public/Proyectos/bot_3.png",
+        "alt": "Robot grande 3D",
+        "caption": ""
+      }
+    ]
+  }
+]
